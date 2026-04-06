@@ -1,0 +1,177 @@
+[
+  {
+    "model": "apps_users.user",
+    "pk": 1,
+    "fields": {
+      "username": "admin",
+      "email": "admin@lms.com",
+      "first_name": "Admin",
+      "last_name": "LMS",
+      "role": "admin",
+      "is_staff": true,
+      "is_superuser": true,
+      "is_active": true,
+      "password": "pbkdf2_sha256$600000$salt$hashedpassword"
+    }
+  },
+  {
+    "model": "apps_users.user",
+    "pk": 2,
+    "fields": {
+      "username": "budi_instructor",
+      "email": "budi@lms.com",
+      "first_name": "Budi",
+      "last_name": "Santoso",
+      "role": "instructor",
+      "is_staff": false,
+      "is_superuser": false,
+      "is_active": true,
+      "password": "pbkdf2_sha256$600000$salt$hashedpassword"
+    }
+  },
+  {
+    "model": "apps_users.user",
+    "pk": 3,
+    "fields": {
+      "username": "siti_student",
+      "email": "siti@lms.com",
+      "first_name": "Siti",
+      "last_name": "Rahayu",
+      "role": "student",
+      "is_staff": false,
+      "is_superuser": false,
+      "is_active": true,
+      "password": "pbkdf2_sha256$600000$salt$hashedpassword"
+    }
+  },
+  {
+    "model": "apps.courses.category",
+    "pk": 1,
+    "fields": {
+      "name": "Programming",
+      "slug": "programming",
+      "description": "Semua hal tentang pemrograman",
+      "parent": null,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "apps.courses.category",
+    "pk": 2,
+    "fields": {
+      "name": "Web Development",
+      "slug": "web-development",
+      "description": "Frontend dan backend web",
+      "parent": 1,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "apps.courses.category",
+    "pk": 3,
+    "fields": {
+      "name": "Data Science",
+      "slug": "data-science",
+      "description": "Data analysis dan machine learning",
+      "parent": 1,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "apps.courses.course",
+    "pk": 1,
+    "fields": {
+      "title": "Django untuk Pemula",
+      "slug": "django-untuk-pemula",
+      "description": "Belajar Django dari nol hingga bisa membuat web app sendiri.",
+      "instructor": 2,
+      "category": 2,
+      "level": "beginner",
+      "is_published": true,
+      "price": "0.00",
+      "created_at": "2025-01-10T08:00:00Z",
+      "updated_at": "2025-01-10T08:00:00Z"
+    }
+  },
+  {
+    "model": "apps.courses.course",
+    "pk": 2,
+    "fields": {
+      "title": "Python Data Science",
+      "slug": "python-data-science",
+      "description": "Analisis data menggunakan Python, Pandas, dan Matplotlib.",
+      "instructor": 2,
+      "category": 3,
+      "level": "intermediate",
+      "is_published": true,
+      "price": "150000.00",
+      "created_at": "2025-01-15T08:00:00Z",
+      "updated_at": "2025-01-15T08:00:00Z"
+    }
+  },
+  {
+    "model": "apps.courses.lesson",
+    "pk": 1,
+    "fields": {
+      "course": 1,
+      "title": "Pengenalan Django dan MVT",
+      "content_type": "video",
+      "content": "https://youtube.com/example1",
+      "duration": 15,
+      "order": 1,
+      "is_free": true,
+      "created_at": "2025-01-10T09:00:00Z"
+    }
+  },
+  {
+    "model": "apps.courses.lesson",
+    "pk": 2,
+    "fields": {
+      "course": 1,
+      "title": "Setup Django Project",
+      "content_type": "video",
+      "content": "https://youtube.com/example2",
+      "duration": 20,
+      "order": 2,
+      "is_free": false,
+      "created_at": "2025-01-10T09:30:00Z"
+    }
+  },
+  {
+    "model": "apps.courses.lesson",
+    "pk": 3,
+    "fields": {
+      "course": 1,
+      "title": "Models dan Database",
+      "content_type": "article",
+      "content": "Artikel tentang Django ORM dan models...",
+      "duration": 30,
+      "order": 3,
+      "is_free": false,
+      "created_at": "2025-01-10T10:00:00Z"
+    }
+  },
+  {
+    "model": "apps.courses.enrollment",
+    "pk": 1,
+    "fields": {
+      "student": 3,
+      "course": 1,
+      "status": "active",
+      "enrolled_at": "2025-01-20T10:00:00Z",
+      "completed_at": null
+    }
+  },
+  {
+    "model": "apps.courses.progress",
+    "pk": 1,
+    "fields": {
+      "student": 3,
+      "lesson": 1,
+      "enrollment": 1,
+      "is_completed": true,
+      "completed_at": "2025-01-20T11:00:00Z",
+      "last_accessed": "2025-01-20T11:00:00Z"
+    }
+  }
+]

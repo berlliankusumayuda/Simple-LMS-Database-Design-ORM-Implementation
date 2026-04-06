@@ -1,0 +1,20 @@
+# Environment
+.env
+*.pyc
+__pycache__/
+*.pyo
+
+# Django
+staticfiles/
+db.sqlite3
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
